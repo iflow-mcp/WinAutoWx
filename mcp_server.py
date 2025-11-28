@@ -73,6 +73,10 @@ async def dump_controls(
         resp.raise_for_status()
         return resp.json()
 
+def main():
+    """Entry point for the MCP server"""
+    app.run()
+
 if __name__ == "__main__":
     # 以 STDIO 方式运行 MCP 服务器
-    app.run()
+    main()
